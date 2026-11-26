@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "What's That Font",
   "version": "1.0.0",
-  "description": "Hover over any page element to see its font family and font size.",
+  "description": "Hover over any element to see its font family, size, and weight. Toggle with the toolbar icon or Ctrl+Shift+F / Cmd+Shift+F.",
   "permissions": ["activeTab", "scripting", "storage"],
   "action": {
     "default_title": "Toggle What's That Font",
@@ -18,7 +18,7 @@
         "default": "Ctrl+Shift+F",
         "mac": "Command+Shift+F"
       },
-      "description": "Toggle font inspector"
+      "description": "Toggle What's That Font inspector"
     }
   },
   "background": {
